@@ -1,0 +1,197 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "What is the poem mainly about?",
+    "options": [
+      "A rainy day at home",
+      "A happy day at school",
+      "A long journey on a train"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which line shows that the classroom is a pleasant place to learn?",
+    "options": [
+      "My heart is a drum that beats with cheer",
+      "My classroom is a garden in the sun",
+      "I jump like popcorn, far and near"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What does the poet compare the teacher to?",
+    "options": [
+      "A rainbow",
+      "A train",
+      "A lighthouse"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which line shows that the child is very active and energetic?",
+    "options": [
+      "I jump like popcorn, far and near",
+      "My book is a window to worlds so wide",
+      "My school is a treasure box of fun"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What does 'My book is a window to worlds so wide' tell us?",
+    "options": [
+      "Books are made of glass",
+      "Books help us learn about many new things",
+      "Books are kept near windows"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which sentence uses a simile?",
+    "options": [
+      "The classroom is a busy beehive.",
+      "She is as gentle as a kitten.",
+      "My heart is a drum."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which sentence uses a metaphor?",
+    "options": [
+      "The playground is a jungle.",
+      "He is as brave as a lion.",
+      "She sings like a bird."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Find the simile.",
+    "options": [
+      "He was a roaring lion.",
+      "Her smile is sunshine.",
+      "The boy runs like the wind."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Find the metaphor.",
+    "options": [
+      "My heart is a drum.",
+      "She ran like the wind.",
+      "He is as tall as a tree."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which one is a simile?",
+    "options": [
+      "The stars are diamonds.",
+      "The baby is as soft as cotton.",
+      "Time is a thief."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "\"My brother is a lion.\"<br> This is a:",
+    "options": [
+      "Simile",
+      "Metaphor"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "\"She is as quiet as a mouse.\"<br> This is a:",
+    "options": [
+      "Metaphor",
+      "Simile"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "\"The book is a window to the world.\"<br> This is a:",
+    "options": [
+      "Metaphor",
+      "Simile"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "\"He jumps like popcorn.\"<br> This is a:",
+    "options": [
+      "Simile",
+      "Metaphor"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "\"Time is a thief.\"<br> This is a:",
+    "options": [
+      "Simile",
+      "Metaphor"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "\"The child ran ___ the wind.\"",
+    "options": [
+      "as",
+      "like",
+      "is"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "\"My classroom ___ a garden.\"",
+    "options": [
+      "like",
+      "as",
+      "is"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "\"She is ___ brave as a lion.\"",
+    "options": [
+      "like",
+      "as",
+      "is"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "\"His mind ___ a computer.\"",
+    "options": [
+      "is",
+      "like",
+      "as"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "\"The baby slept ___ a log.\"",
+    "options": [
+      "is",
+      "like",
+      "as"
+    ],
+    "correct": 1
+  }
+]
